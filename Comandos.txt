@@ -1,0 +1,18 @@
+git status ---> ver estados de cambios
+git add archivo.txt ---> añadir un archivo en especifico
+git add . ---> añadir todos los cambios
+git commit -m "mensaje del cambio"
+git push origin main --> subir a Github
+git pull --> traer cambios del remoto 
+
+RAMAS - BRANCHES: para trabar en nuevas funcionalidades sin romper el código principal
+
+git branch nueva-rama ---> crea una rama
+git checkout nueva-rama ---> cambia
+git checkout -b fix-bug ----> crear y cambiar a la vez
+git merge nueva-rama ----> fusionar en la rama actual
+git branch -d nueva rama ----> borrar rama local 
+
+
+
+
