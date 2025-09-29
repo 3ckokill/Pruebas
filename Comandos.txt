@@ -13,6 +13,7 @@ git checkout -b fix-bug ----> crear y cambiar a la vez
 git merge nueva-rama ----> fusionar en la rama actual
 git branch -d nueva rama ----> borrar rama local 
 
+PULL REQUEST: es una solicitud para unir(fusionar) una rama con otra normalmente la rama trabajo con el main 
 probando git branch
 creando una rama
 
