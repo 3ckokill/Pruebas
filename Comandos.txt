@@ -13,6 +13,10 @@ git checkout -b fix-bug ----> crear y cambiar a la vez
 git merge nueva-rama ----> fusionar en la rama actual
 git branch -d nueva rama ----> borrar rama local 
 
+probando git branch
+creando una rama
+
+
 
 
 
